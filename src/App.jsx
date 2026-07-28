@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import './style.css'
 
-const HER_NAME = 'You'
+const HER_NAME = 'Sarmi'
 
 const LETTER_TEXT = `Hey ${HER_NAME},
 
